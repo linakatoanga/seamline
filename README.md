@@ -1,57 +1,123 @@
 # Seamline
 
-A personalized denim storefront that helps users find jeans based on their measurements, proportions, preferred style, and desired fit.
+Seamline is a personalized denim fit platform that helps users understand how different jeans may fit their unique body proportions.
 
-## Overview
+Users can compare standard and curvy denim styles, preview how different cuts may look on a visual representation of their body, and create a personalized denim specification when standard sizing does not meet their needs.
 
-Seamline is designed for people who often find that denim styles fit differently on their bodies than they appear on standard models.
+## The problem
 
-Users can browse personalized denim options, compare styles, and use their measurements to make more informed purchasing decisions.
+Many people have difficulty finding jeans that fit their proportions because standard sizing reduces the body to a waist and hip measurement.
+
+Two people can have similar measurements but very different:
+
+- Glute or seat projection
+- Hip-dip prominence
+- Thigh fullness
+- Waist-to-hip proportions
+- Torso length
+- Leg length
+- Rise preferences
+
+As a result, a style may look completely different on different bodies.
 
 ## Core experience
 
 Seamline will allow users to:
 
-1. Enter their body measurements and proportions.
-2. Browse denim products personalized to their measurements and preferences.
-3. Select a desired style and fit.
-4. Use an interactive 3D visualization to preview how the style may look on their proportions.
-5. Compare products before purchasing.
-6. Buy denim that better matches their body and fit preferences.
+1. Create a fit profile using measurements and body-shape details.
+2. Adjust visual traits such as hip-dip prominence, seat projection, and thigh fullness.
+3. Browse denim styles from standard and curvy sizing lines.
+4. Preview different styles on a personalized visual body model.
+5. Compare how different rises, cuts, and fits may appear.
+6. Generate a personalized denim specification when an existing product does not provide the desired fit.
+7. Compare the personalized version with the closest existing product.
+8. View estimated alterations or fit differences before purchasing.
 
-The visualization is intended as an estimate to support shopping decisions, not an exact guarantee of fit.
+## Fit profile
+
+The fit profile will combine measurements with visual proportion information, including:
+
+- Height
+- Waist
+- Hips
+- Thigh
+- Inseam
+- Rise preference
+- Torso-to-leg proportion
+- Seat or glute projection
+- Hip-dip prominence
+- Thigh fullness
+- Preferred style
+- Desired fit and looseness
+
+Measurements will be the foundation of the model, while visual adjustments will help account for body shape details that measurements alone cannot represent.
+
+## Product modes
+
+### Existing denim
+
+Users can preview existing products and compare:
+
+- Standard sizing
+- Curvy sizing
+- Straight-leg styles
+- Wide-leg styles
+- Bootcut styles
+- Skinny styles
+- Different rises and inseams
+
+### Personalized denim
+
+Users can create a pair based on a selected style and their fit profile.
+
+For example, a user could select wide-leg jeans and request additional thigh room while maintaining a specific waist, rise, and leg shape.
+
+## Fit explanations
+
+Seamline may explain results in a user-friendly way, such as:
+
+> The closest existing style is a curvy wide-leg jean. Your personalized version would require a smaller waist measurement and additional room through the hips and thighs.
+
+These results are estimates and should be verified using actual garment measurements and production data.
 
 ## Project goals
 
-- Create a personalized denim shopping experience
-- Make product recommendations more relevant to each user
-- Show how body proportions can affect the appearance of different styles
-- Help users shop with more confidence
-- Connect fit personalization with a real e-commerce experience
+- Make denim shopping more personalized
+- Help users understand how proportions affect fit
+- Show the difference between standard, curvy, and personalized fits
+- Make fit information easier to understand
+- Create a practical software engineering and product design project
 
-## Planned features
+## Planned technology
 
-- Personalized user profiles
-- Measurement and proportion input
-- Denim product catalog
-- Style and fit preferences
-- Personalized product recommendations
-- Interactive 3D fit visualization
-- Product comparison
-- Shopping cart and checkout experience
-- Clear sizing and fit information
-- Responsive user interface
+- Java
+- Spring Boot
+- PostgreSQL
+- React
+- REST APIs
+- GitHub
+- GitHub Actions
 
 ## Project status
 
 Early development.
 
-The project is being built incrementally through planned features, issues, testing, documentation, and interface improvements.
+The backend foundation and PostgreSQL connection have been established. The next stages will include authentication, fit profiles, denim product data, the storefront, and the visual fit experience.
+
+## Important scope note
+
+The first version will provide an estimated visual fit experience and personalized denim specifications.
+
+It will not initially guarantee exact garment fit, replace a professional tailor, or process real manufacturing orders.
 
 ## Development workflow
 
-Work is organized through feature branches, issues, project tracking, pull requests, and incremental commits.
+Work is organized through:
 
-## Technologies
-
-Technologies will be documented as development progresses.
+- GitHub Issues
+- GitHub Projects
+- Feature branches
+- Pull requests
+- Incremental commits
+- Testing
+- Documentation
